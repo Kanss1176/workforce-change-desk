@@ -37,8 +37,8 @@ python -m venv .venv
 - [x] Repository, settings and automatic tests
 - [x] Data downloaded, profiled and cleaned
 - [x] First June to September comparison
-- [ ] Written rules for checking changes
-- [ ] Test requests and labelled planted errors
+- [x] Written rules for checking changes
+- [x] Test requests and labelled planted errors
 - [ ] Approval step and audit log
 - [ ] AI request reader and agents, with evaluation
 - [ ] Report and demo video

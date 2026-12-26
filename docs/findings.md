@@ -40,3 +40,11 @@ Errors were added to an in-memory copy of the September senior data.
 These errors were written to test the rules, so this is not a measure of
 real-world accuracy. Finding a wrong manager needs something to compare
 against, such as an approved change request.
+
+## Approved request check (SIMULATED)
+Manager changes were compared with test requests on an in-memory copy of
+September. The check flagged 5 unapproved changes, 5 wrong values and 5
+changes not done. The 5 correct changes were not flagged.
+
+This shows the logic works on test cases. It depends on the approved request
+itself being correct.
