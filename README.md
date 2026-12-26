@@ -1,5 +1,11 @@
 # Workforce Change Desk
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Tests](https://img.shields.io/badge/tests-pytest-green)
+![Data](https://img.shields.io/badge/data-UK%20Open%20Government%20Licence-orange)
+![AI](https://img.shields.io/badge/AI-local%20LLM%20Ollama-purple)
+![Status](https://img.shields.io/badge/status-version%201-lightgrey)
+
 [Watch the 2-minute demo](https://youtu.be/rc41IcaQJK0) (captions only, no sound)
 
 A practice project on checking and controlling changes to posts and managers.
