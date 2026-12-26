@@ -1,4 +1,4 @@
-# # Workforce Change Desk
+# Workforce Change Desk
 
 A practice project on workforce data operations: checking and controlling
 changes to positions, managers, units and office locations.
