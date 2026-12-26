@@ -28,6 +28,10 @@ def read_request(message, known_posts, ask=ask_ollama, enabled=AI_ENABLED):
     """Return a checked request, or None so that a person handles it."""
     if not enabled:
         return None
+    mentioned = [p for p in known_posts
+                 if re.search(rf"(?<!\w){re.escape(p)}(?!\w)", message)]
+    if len(mentioned) > 2:
+        return None
     try:
         answer = json.loads(ask(message))
         post, manager = answer["post"], answer["new_manager"]

@@ -22,3 +22,8 @@ def test_broken_answer_is_refused():
 
 def test_kill_switch_stops_the_ai():
     assert read('{"post": "A1", "new_manager": "B2"}', enabled=False) is None
+    
+
+def test_more_than_two_posts_goes_to_a_person():
+    answer = '{"post": "A1", "new_manager": "B2"}'
+    assert read(answer, "Move A1 under B2 and C3 under A1") is None
