@@ -5,6 +5,17 @@
 ![Data](https://img.shields.io/badge/data-UK%20Open%20Government%20Licence-orange)
 ![AI](https://img.shields.io/badge/AI-local%20LLM%20Ollama-purple)
 ![Status](https://img.shields.io/badge/status-version%201-lightgrey)
+![GitHub Actions](https://img.shields.io/badge/topic-github--actions-lightgrey)
+![LLM](https://img.shields.io/badge/topic-llm-purple)
+![Ollama](https://img.shields.io/badge/topic-ollama-purple)
+![Human in the loop](https://img.shields.io/badge/topic-human--in--the--loop-purple)
+![Data quality](https://img.shields.io/badge/topic-data--quality-orange)
+![Data validation](https://img.shields.io/badge/topic-data--validation-orange)
+![Data cleaning](https://img.shields.io/badge/topic-data--cleaning-orange)
+![Audit log](https://img.shields.io/badge/topic-audit--log-red)
+![Workforce data](https://img.shields.io/badge/topic-workforce--data-teal)
+![HR analytics](https://img.shields.io/badge/topic-hr--analytics-teal)
+![Open data](https://img.shields.io/badge/topic-open--data-yellow)
 
 [Watch the 2-minute demo](https://youtu.be/rc41IcaQJK0) (captions only, no sound)
 
