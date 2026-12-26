@@ -48,3 +48,18 @@ changes not done. The 5 correct changes were not flagged.
 
 This shows the logic works on test cases. It depends on the approved request
 itself being correct.
+
+## AI request reader (SIMULATED messages)
+Model: qwen2.5:3b, run locally with Ollama. 15 test messages.
+
+| Result | Before fix | After fix |
+|---|---|---|
+| Correct | 12 | 12 |
+| Wrong request accepted | 2 | 1 |
+| Good request passed to a person | 1 | 2 |
+
+The fix sends messages naming more than two posts to a person. It was made
+after seeing these messages, so the "after" score is not an independent test.
+
+Remaining error: "P102 will now be the manager of P104" was read in the
+reverse direction. A person must still check every suggestion.

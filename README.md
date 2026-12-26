@@ -47,3 +47,19 @@ python -m venv .venv
 - AI request reader
 
 AI assistance: [docs/ai_use_disclosure.md](docs/ai_use_disclosure.md)
+## What version 1 does
+- Cleans the data and removes personal details
+- Compares June with September
+- Checks for broken records
+- Matches manager changes to approved requests (simulated)
+- Approves, rejects or blocks a change and writes an audit log
+- Reads a change message with a local AI model (off by default)
+
+## AI reader result
+On 15 simulated messages: 12 correct, 1 wrong suggestion, 2 valid requests
+passed to a person. Details: [docs/findings.md](docs/findings.md)
+
+To repeat it, install Ollama, run `ollama pull qwen2.5:3b`, then
+`.\.venv\Scripts\python scripts\evaluate_reader.py`.
+
+AI assistance: [docs/ai_use_disclosure.md](docs/ai_use_disclosure.md)
