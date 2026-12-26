@@ -1,4 +1,4 @@
-# Workforce Change Desk (work in progress)
+# # Workforce Change Desk
 
 A practice project on workforce data operations: checking and controlling
 changes to positions, managers, units and office locations.
@@ -31,16 +31,19 @@ python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 .\.venv\Scripts\python scripts\clean_data.py
 .\.venv\Scripts\python scripts\compare_data.py
+.\.venv\Scripts\python scripts\check_data.py
+.\.venv\Scripts\python scripts\plant_errors.py
+.\.venv\Scripts\python scripts\test_requests.py
 ```
 
-## Progress
-- [x] Repository, settings and automatic tests
-- [x] Data downloaded, profiled and cleaned
-- [x] First June to September comparison
-- [x] Written rules for checking changes
-- [x] Test requests and labelled planted errors
-- [ ] Approval step and audit log
-- [ ] AI request reader and agents, with evaluation
-- [ ] Report and demo video
+## What version 1 does
+- Cleans the data and removes personal details
+- Compares June with September
+- Checks for broken records
+- Matches manager changes to approved requests (simulated)
+
+## Possible next steps
+- Approval step and audit log
+- AI request reader
 
 AI assistance: [docs/ai_use_disclosure.md](docs/ai_use_disclosure.md)

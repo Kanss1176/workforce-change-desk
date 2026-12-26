@@ -7,3 +7,4 @@
 - There are no real change requests. Any test requests will be written and
   labelled as simulated.
 - Rules, approval, audit log and AI features are not built yet.
+- Version 1 has no approval workflow, audit log or AI features.
