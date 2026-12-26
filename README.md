@@ -63,3 +63,4 @@ To repeat it, install Ollama, run `ollama pull qwen2.5:3b`, then
 `.\.venv\Scripts\python scripts\evaluate_reader.py`.
 
 AI assistance: [docs/ai_use_disclosure.md](docs/ai_use_disclosure.md)
+[Watch the 2-minute demo](https://youtu.be/rc41IcaQJK0) (captions only, no sound)
