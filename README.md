@@ -1,30 +1,46 @@
 # Workforce Change Desk (work in progress)
 
-A practice system for the kind of work an HR operations team does: reading requests to change a person's
-location, cost centre or supervisor, checking them against written rules, applying only approved changes,
-recording every step, reconciling headcount, and reporting.
+A practice project on workforce data operations: checking and controlling
+changes to positions, managers, units and office locations.
 
-**Status: Stage 0 to 3 (setup and data). Nothing here is Visa data. The company is fictional.**
+**This is not Visa data.** It uses public UK government data and has no
+connection to any employer.
 
-## Data classes
-See [docs/data_classes.md](docs/data_classes.md). OBSERVED, ASSUMED and SIMULATED data are kept apart.
+## Data
+Ministry of Defence organogram, National Armaments Director Group,
+30 June and 30 September 2026:
+[dataset on data.gov.uk](https://www.data.gov.uk/dataset/17a8d7f3-2c30-4e09-92f8-6a59911a607d/mod-organogram-of-staff-roles-salaries-national-armaments-director-group-nadg).
+Contains public sector information licensed under the Open Government Licence v3.0.
 
-## Quick start
-```
+Raw files are not stored in this repository. Names, phone numbers and emails
+are removed before analysis.
+
+## First results
+- Senior posts: 307 in June, 312 in September.
+- Manager post changed for 73 posts and office region for 9.
+- 270 posts showed a new unit name. This looks like a labelling change,
+  not 270 moves.
+
+Details and limits: [docs/findings.md](docs/findings.md)
+
+## Run it (Windows)
+Download the four CSV files into `data/raw`, then:
+
+```powershell
 python -m venv .venv
-.venv/bin/pip install -r requirements.txt     # Windows: .venv\Scripts\pip
-.venv/bin/python -m pytest -q                 # Windows: .venv\Scripts\python -m pytest -q
+.\.venv\Scripts\python -m pip install -r requirements.txt
+.\.venv\Scripts\python scripts\clean_data.py
+.\.venv\Scripts\python scripts\compare_data.py
 ```
 
-## Roadmap
-- [x] Repository, settings, automatic tests
-- [ ] Public data downloaded and profiled (OPM Federal Workforce Data)
-- [ ] Synthetic company generator with planted problems
-- [ ] Database, data controls, rule engine, audit log
-- [ ] Case log and SLA, reconciler, orphan finder
-- [ ] Review screen, dashboard, Excel report
-- [ ] AI agents with evaluation
-- [ ] Results table and demo video
+## Progress
+- [x] Repository, settings and automatic tests
+- [x] Data downloaded, profiled and cleaned
+- [x] First June to September comparison
+- [ ] Written rules for checking changes
+- [ ] Test requests and labelled planted errors
+- [ ] Approval step and audit log
+- [ ] AI request reader and agents, with evaluation
+- [ ] Report and demo video
 
-## Limitations
-See [docs/limitations.md](docs/limitations.md).
+AI assistance: [docs/ai_use_disclosure.md](docs/ai_use_disclosure.md)
