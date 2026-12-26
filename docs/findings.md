@@ -21,3 +21,22 @@ I treat this as a labelling change, not as 270 moves.
 ## Limits
 - Two snapshots do not show why or when a change happened.
 - An added or removed post reference is not proof of a hire or an exit.
+
+## Rule checks
+The four rules (repeated reference, missing manager, reporting loop, bad FTE)
+found no problems in either senior file.
+
+## Test with planted errors (SIMULATED)
+Errors were added to an in-memory copy of the September senior data.
+
+| Planted error | Caught |
+|---|---|
+| Repeated reference | 5 of 5 |
+| Missing manager | 5 of 5 |
+| Reporting loop | 5 of 5 |
+| Bad FTE | 5 of 5 |
+| Wrong but real manager | 0 of 5 |
+
+These errors were written to test the rules, so this is not a measure of
+real-world accuracy. Finding a wrong manager needs something to compare
+against, such as an approved change request.
